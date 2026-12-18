@@ -4,7 +4,8 @@ Team: Dimitri (Biden46Fan / Koufos41fan), Brendan (Swootey), Nick (Glittey), Jac
 
 ## House style (do not change without Nick)
 - Vertical 1080x1920, cold open on the best moment, rewind, kill-feed cards, captions, @snb_bedwars watermark, SNB outro.
-- CLEAN edits: the narrator must always be clear. Steady music level. At most 1-2 meme sounds per reel, never over the narrator.
+- CLEAN edits: the narrator must always be clear. Steady music level.
+- Use the meme sound library a lot (Nick, Dec 18): 3-5 sounds per reel on punchlines (kills, fails, wins, reactions), placed in the gaps between narrator lines, never on top of them.
 - Every post has a cover, a caption (all 4 members, like/comment/follow, 5 hashtags) and the video.
 - Posting slots: regular posts 10:00 and 18:00 on both apps; Instagram trial reels 11:30 / 14:00 / 16:30.
 - Ranking/compilation videos: ONE short narrator line per item, said at the item start and matching the on-screen label word for word; at least ~1 s gap between lines; one big title per play (at the kill); steady beat (no song that clashes); kill booms only ~9 dB above the mix.
