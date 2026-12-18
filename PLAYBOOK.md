@@ -31,3 +31,5 @@ TikTok (day 1): Little Dynamite 173, untitled 146, "Why do you need a sword" 22.
 
 ## Daily report log
 (The daily analytics task adds one entry here per day.)
+
+- 2026-12-18: New format: 3D animated story short ("Nobody Breaks Beds"), Blender + af_nova narrator, one-word captions, white score cards, green pills. IG Reel Dec 22 6 PM, TikTok Dec 24 2 PM. Compare its views with the gameplay edits.
