@@ -50,3 +50,5 @@ TikTok: Little Dynamite 201, untitled 195, Brendan 1v2 139 (better than its 67 o
   Lessons: (1) meme-sound/punchline openers skip at 27-34% vs 45-74% for narrated recaps; (2) the 72 s sword edit that won on Instagram got 24 views on TikTok, so length alone does not earn TikTok reach; (3) off-slot 3 AM posting killed a reel; (4) Brendan 1v2 did 2x better on TikTok than Instagram, so fast 1v2 clips suit TikTok.
 
 - 2026-12-19: Nick wants music clearly audible. Builder default music bed raised (music_vol 0.45, duck ratio 3; was 0.2 / 5, which buried it under nonstop narration). 5 Dynamite used 0.55 / 2.5. Narrator still on top.
+
+- 2026-12-19: Music library now has Fluffing a Duck and Monkeys Spinning Monkeys (Kevin MacLeod, CC BY 4.0): goofy/comedy beds. Credit needed: add "Music: Kevin MacLeod (incompetech.com), CC BY 4.0" to the caption when used. Pass as song=(file, drop_or_0, video_time).

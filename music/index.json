@@ -1,0 +1,40 @@
+[
+ {
+  "file": "kulakovka-tiktok.mp3",
+  "title": "Kulakovka - TikTok",
+  "duration": 123.82,
+  "bpm": 95.7,
+  "first_beat": 0.07,
+  "drop": 9.82,
+  "loud_from": 13.0,
+  "mood": "",
+  "source": "uploaded by Nick",
+  "added": "2026-12-17"
+ },
+ {
+  "file": "fluffing-a-duck.mp3",
+  "title": "Kevin MacLeod - Fluffing a Duck",
+  "duration": 67.37,
+  "bpm": 161.5,
+  "first_beat": 0.81,
+  "drop": null,
+  "loud_from": 0.0,
+  "mood": "goofy, bouncy, comedic; fails, 'bad day' and funny videos",
+  "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (CC BY 4.0). Downloaded via chosic.com.",
+  "source": "uploaded by Nick",
+  "added": "2026-12-19"
+ },
+ {
+  "file": "monkeys-spinning-monkeys.mp3",
+  "title": "Kevin MacLeod - Monkeys Spinning Monkeys",
+  "duration": 125.07,
+  "bpm": 143.6,
+  "first_beat": 0.07,
+  "drop": null,
+  "loud_from": 0.07,
+  "mood": "playful, silly, light; comedy, chaos, troll plays, 60-second funny videos",
+  "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (CC BY 4.0). Downloaded via chosic.com.",
+  "source": "uploaded by Nick",
+  "added": "2026-12-19"
+ }
+]
