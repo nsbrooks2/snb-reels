@@ -48,3 +48,5 @@ TikTok: Little Dynamite 201, untitled 195, Brendan 1v2 139 (better than its 67 o
   TikTok full-watch rate and avg watch time come back empty from Metricool (likely a personal, not Business, account), so watch time cannot be judged yet.
   Trial reels: none published (account not eligible); 8 TRIAL_REEL items are still Metricool drafts Dec 19-21, so no winner to share. 60-second ranking videos not live yet (first: Dimitri's Top 5 on TikTok Dec 19 2 PM, Top 5 Dynamite on Instagram Dec 19 6 PM).
   Lessons: (1) meme-sound/punchline openers skip at 27-34% vs 45-74% for narrated recaps; (2) the 72 s sword edit that won on Instagram got 24 views on TikTok, so length alone does not earn TikTok reach; (3) off-slot 3 AM posting killed a reel; (4) Brendan 1v2 did 2x better on TikTok than Instagram, so fast 1v2 clips suit TikTok.
+
+- 2026-12-19: Nick wants music clearly audible. Builder default music bed raised (music_vol 0.45, duck ratio 3; was 0.2 / 5, which buried it under nonstop narration). 5 Dynamite used 0.55 / 2.5. Narrator still on top.
