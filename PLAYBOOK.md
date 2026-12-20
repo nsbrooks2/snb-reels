@@ -11,13 +11,14 @@ Team: Dimitri (Biden46Fan / Koufos41fan), Brendan (Swootey), Nick (Glittey), Jac
 - Ranking/compilation videos: ONE short narrator line per item, said at the item start and matching the on-screen label word for word; at least ~1 s gap between lines; one big title per play (at the kill); steady beat (no song that clashes); kill booms only ~9 dB above the mix.
 - TikTok has no trial reels: never post near-duplicates there. TikTok Creator Rewards needs videos of 60+ seconds.
 
-## What is working (as of 2026-12-18 night)
+## What is working (as of 2026-12-19 night)
 Instagram reels, ranked by views:
 1. Speed Builder: 1,416 views, 49% skip rate (best format: real-time skill + "no speed-up")
 2. "What is a sword for" (Nick's own edit): 1,277 views, 143 interactions, 18 shares, 17.8 s avg watch (best engagement)
 3. Sniper Mode "Wya blue?": 1,217 views, 34% skip (grew from 809 in a day)
-4. "Silence" Shut Up edit: 720 views, 31% skip
-Meme-sound / punchline openers have the lowest skip rates (Milwaukee 27%, Silence 31%, sword 34%, Wya blue 34%).
+4. "Silence" Shut Up edit: 729 views, 31% skip
+5. Ninja bed (Dimitri digs through wool): 655 views, 38% skip, 7 shares (best narrated clip; sneaky bed breaks work)
+Meme-sound / punchline openers have the lowest skip rates (Milwaukee 34%, Silence 31%, sword 34%, Wya blue 34%).
 Most narrated story / team-wipe reels: 150-400 views with 45-74% skip. Skip rate is still the main problem.
 TikTok: Little Dynamite 201, untitled 195, Brendan 1v2 139 (better than its 67 on Instagram), "Why do you need a sword" 24.
 
@@ -26,7 +27,7 @@ TikTok: Little Dynamite 201, untitled 195, Brendan 1v2 139 (better than its 67 o
 - Open on the result; re-hook around 0:07.
 - Trial reels: one winner, many hooks; at most ~3 a day; share the winners to the main feed by hand.
 - Start on a meme sound or a spoken punchline/question, not a narrated setup: those reels skip at 27-34% vs 45-74% for narrated recaps.
-- Stay in the posting slots: the 3 AM reel (Dec 16 bounty wind charge) got 16 views.
+- Stay in the posting slots: both ~9 PM CT reels flopped (bounty wind charge 17 views, bounty bunker 169). Note: Metricool post times are UTC (CT = UTC-6).
 
 ## Tests running
 - 15 Instagram trial reels Dec 18-24 (11 Speed Builder hooks/speeds/colors/endings, 4 Sniper Mode hooks).
@@ -52,3 +53,12 @@ TikTok: Little Dynamite 201, untitled 195, Brendan 1v2 139 (better than its 67 o
 - 2026-12-19: Nick wants music clearly audible. Builder default music bed raised (music_vol 0.45, duck ratio 3; was 0.2 / 5, which buried it under nonstop narration). 5 Dynamite used 0.55 / 2.5. Narrator still on top.
 
 - 2026-12-19: Music library now has Fluffing a Duck and Monkeys Spinning Monkeys (Kevin MacLeod, CC BY 4.0): goofy/comedy beds. Credit needed: add "Music: Kevin MacLeod (incompetech.com), CC BY 4.0" to the caption when used. Pass as song=(file, drop_or_0, video_time).
+
+- 2026-12-19 (daily report, last 14 days). Followers: Instagram 151 (was 150 on Dec 17; +4 gained / -1 lost Dec 16-18). TikTok followers (TKEV07): 2 on Dec 18 (1 on Dec 17).
+  Instagram top 3 (unchanged): Speed Builder 1,418 views / 1,248 reach / 16 interactions / 3 shares / 49.2% skip; "What is a sword for" 1,279 / 1,107 / 143 / 18 / 34.3%; "Wya blue?" 1,219 / 1,024 / 20 / 5 / 34.5%. Risers: Ninja bed 655 / 529 / 9 / 7 / 37.7%; Pickaxe green bed 403 / 361 / 1 / 0 / 40.2%; Milwaukee 333 / 287 / 4 / 0 / 34.0%.
+  Instagram bottom 3: Bounty wind charge 17 / 6 / 1 / 0 / 81.8%; Brendan 1v2 76 / 134 / 3 / 2 / 60.0%; Yellow team wipe 154 / 136 / 1 / 0 / 74.6%. Today: Top 5 Dynamite ranking ("4 enemies who should've stayed home") 202 / 157 / 3 / 0 / 45.5%, avg watch 7.1 s; "3 dynamite from Dimitri" 163 / 141 / 2 / 0 / 54.2% (both still early).
+  TikTok top 3: Little Dynamite 203 views / 6 likes / 0 comments / 0 shares (25 s); untitled 200 / 4 / 0 / 0 (39 s); Brendan 1v2 147 / 3 / 0 / 2 (24 s). Milwaukee climbed 26 -> 128 / 3 likes.
+  TikTok bottom 3: "Why do you need a sword" 26 / 2 / 0 / 0 (72 s); Blender Glittey Play 96 / 3 / 0 / 0 (32 s); Valpipe void chase 100 / 1 / 0 / 0 (25 s). Brendan diamond 1v1 102 / 0 (today).
+  60-second rankings: TikTok Top 5 Dynamite 107 views / 2 likes (day 1), Dimitri's Top 5 109 / 2 (6 h) = same ~100-view floor as every other TikTok, no lift yet; full-watch rate and avg watch still empty from Metricool, so Creator Rewards watch time cannot be judged. Instagram Top 5 Dynamite held viewers only 7.1 s on a ~60 s video.
+  Trial reels: still none published (7 TRIAL_REEL items remain Metricool drafts Dec 20-22), so no winner to share.
+  Lessons: (1) sneaky bed breaks (Ninja bed, pickaxe bed) are the best narrated clips: 38-40% skip, Ninja bed 7 shares; (2) the 60 s ranking is not earning watch on Instagram (7 s avg) and is flat on TikTok: wait for Dimitri's Top 5 on IG (Dec 20 10 AM) before making more; (3) Milwaukee meme montage keeps the lowest skip (34%) and is the only TikTok that kept climbing a day later; (4) correction: Metricool times are UTC, the wind-charge flop went out ~9 PM CT, not 3 AM; both 9 PM CT posts flopped, so the slot rule still holds.
