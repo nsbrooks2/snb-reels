@@ -9,6 +9,7 @@ Team: Dimitri (Biden46Fan / Koufos41fan), Brendan (Swootey), Nick (Glittey), Jac
 - Every post has a cover, a caption (all 4 members, like/comment/follow, 5 hashtags) and the video.
 - Posting slots: regular posts 10:00 and 18:00 on both apps; Instagram trial reels 11:30 / 14:00 / 16:30.
 - Ranking/compilation videos: ONE short narrator line per item, said at the item start and matching the on-screen label word for word; at least ~1 s gap between lines; one big title per play (at the kill); steady beat (no song that clashes); kill booms only ~9 dB above the mix.
+- Trend check before posting (Nick, Dec 20): ~40 min before each 10:00 / 14:00 / 18:00 slot, a scheduled task updates the hook, up to 2 hashtags and the TikTok title when a current trend (last 7 days) truly fits the clip. No forced trends; the video, cover and time stay the same.
 - TikTok has no trial reels: never post near-duplicates there. TikTok Creator Rewards needs videos of 60+ seconds.
 
 ## What is working (as of 2026-12-19 night)
@@ -32,6 +33,9 @@ TikTok: Little Dynamite 201, untitled 195, Brendan 1v2 139 (better than its 67 o
 ## Tests running
 - 15 Instagram trial reels Dec 18-24 (11 Speed Builder hooks/speeds/colors/endings, 4 Sniper Mode hooks).
 - First 60-second ranking videos: "Top 5 Dynamite Plays", "Dimitri's Top 5" (TikTok + Instagram, Dec 18-20).
+
+## Trend update log
+(The pre-post trend task adds one line per post here. Compare changed vs unchanged posts in the daily report.)
 
 ## Daily report log
 (The daily analytics task adds one entry here per day.)
