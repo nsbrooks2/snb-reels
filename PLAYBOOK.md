@@ -101,3 +101,5 @@ TikTok: Little Dynamite 201, untitled 195, Brendan 1v2 139 (better than its 67 o
   Lessons: (1) no new data, so "What is working" and "Lessons" are unchanged; (2) the account limit is now the only thing blocking growth: fix it before making more edits, or the queue keeps burning good clips (Wya blue TikTok, Nobody Breaks Beds IG); (3) once fixed, reschedule the failed Speed Builder TikTok test and the 3D "Nobody Breaks Beds" Instagram reel, since those are the two open experiments.
 
 - 2026-12-23: Posting stopped Dec 21 2 PM: Metricool Free = 20 PUBLISHED posts per calendar month (resets the 1st). 11 posts failed Dec 21-23; everything still pending in Dec will fail too. Fix options: Buffer free (3 channels, 10 queued per channel, no monthly cap) or Metricool Starter (~$20/mo, unlimited).
+
+- 2026-12-23: Switched posting to Buffer (free: 10 scheduled per channel at a time, no monthly cap). Remaining posts live in buffer_queue.json; a daily scheduled task refills Buffer from it. Metricool now only for analytics.
