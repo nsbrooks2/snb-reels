@@ -99,3 +99,5 @@ TikTok: Little Dynamite 201, untitled 195, Brendan 1v2 139 (better than its 67 o
   TikTok top 3 (views): Little Dynamite 203; untitled 200; Brendan 1v2 147. Bottom 3: "Why do you need a sword" 26; "6 dynamite, Jack avenged" 41; Blender Glittey Play 96. Full-watch rate and avg watch time still empty.
   60-second rankings: unchanged (TikTok 107 / 109; IG ranking 7.4 s avg watch). Trial reels: none published, no winner.
   Lessons: (1) no new data, so "What is working" and "Lessons" are unchanged; (2) the account limit is now the only thing blocking growth: fix it before making more edits, or the queue keeps burning good clips (Wya blue TikTok, Nobody Breaks Beds IG); (3) once fixed, reschedule the failed Speed Builder TikTok test and the 3D "Nobody Breaks Beds" Instagram reel, since those are the two open experiments.
+
+- 2026-12-23: Posting stopped Dec 21 2 PM: Metricool Free = 20 PUBLISHED posts per calendar month (resets the 1st). 11 posts failed Dec 21-23; everything still pending in Dec will fail too. Fix options: Buffer free (3 channels, 10 queued per channel, no monthly cap) or Metricool Starter (~$20/mo, unlimited).
