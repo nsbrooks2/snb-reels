@@ -1,6 +1,7 @@
 # SNB Bedwars growth playbook
 Accounts: Instagram @snb_bedwars, TikTok @snb.bedwars (Metricool brand id 9016022, timezone America/Chicago).
-Team: Dimitri (Biden46Fan / Koufos41fan), Brendan (Swootey), Nick (Glittey), Jack (Symbelic).
+Team (gamer tags ONLY in anything public): Biden46Fan / Koufos41fan, Swootey, Glittey, Symbelic.
+- NAMES RULE (Dec 24): never say or show anyone's real name in captions, titles, covers, on-screen text or narration. Gamer tags only. Squad line: "SNB Bedwars: Biden46Fan, Swootey, Glittey & Symbelic". POV labels: "POV: SWOOTEY" etc.
 
 ## House style (do not change without Nick)
 - Vertical 1080x1920, cold open on the best moment, rewind, kill-feed cards, captions, @snb_bedwars watermark, SNB outro.
