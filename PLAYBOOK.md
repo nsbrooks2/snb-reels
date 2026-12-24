@@ -116,3 +116,5 @@ TikTok (as of Dec 23): Little Dynamite 205, untitled 202, Dimitri's Top 5 rankin
   Lessons: (1) on TikTok the 60 s person-led ranking is the best new format since Dec 17 (149 vs ~107 floor); make the next ranking about one player (Brendan's or Nick's Top 5); (2) dynamite clips are saturated on both apps: 5 dynamite TikToks Dec 18-21 all landed 104-116 with 0-1 likes, matching the Instagram median of ~180; (3) the 3 best TikToks are still the Dec 17 uploads, so the account is stuck on a ~100-view floor: getting posts out again (Buffer) matters more than the edit right now; (4) a frozen IG with a syncing TikTok means checking the Metricool Instagram connection, not waiting.
 
 - End card poster: /home/claude/assets/poster_tags.jpg (real names covered, gamer tags only). Used by vbuild.py since Dec 24.
+
+- RAW TEST (Dec 24): straight clips, untouched, letterboxed in 1080x1920 (black bars top/bottom), short old-style caption. Wind charge raw posted Dec 24 3:31 PM; Epic Victory raw + Blue bed raw at queue front. Compare vs edited versions of the same clips (Swootey Yeeted, Glittey Air Strike, 3 Beds 1 Biden46Fan).
