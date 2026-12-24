@@ -21,7 +21,7 @@ Instagram reels, ranked by views:
 5. Ninja bed (Dimitri digs through wool): 655 views, 38% skip, 7 shares (best narrated clip; sneaky bed breaks work)
 Meme-sound / punchline openers have the lowest skip rates (Milwaukee 34%, Silence 31%, sword 34%, Wya blue 34%).
 Most narrated story / team-wipe reels: 150-400 views with 45-74% skip. Skip rate is still the main problem.
-TikTok: Little Dynamite 201, untitled 195, Brendan 1v2 139 (better than its 67 on Instagram), "Why do you need a sword" 24.
+TikTok (as of Dec 23): Little Dynamite 205, untitled 202, Dimitri's Top 5 ranking 149 (best since Dec 17), Brendan 1v2 148 (better than its 76 on Instagram), "Why do you need a sword" 29. Everything else sits on a ~100-120 view floor.
 
 ## Lessons
 - Skill/speed and funny formats beat narrated "story" recaps.
@@ -103,3 +103,13 @@ TikTok: Little Dynamite 201, untitled 195, Brendan 1v2 139 (better than its 67 o
 - 2026-12-23: Posting stopped Dec 21 2 PM: Metricool Free = 20 PUBLISHED posts per calendar month (resets the 1st). 11 posts failed Dec 21-23; everything still pending in Dec will fail too. Fix options: Buffer free (3 channels, 10 queued per channel, no monthly cap) or Metricool Starter (~$20/mo, unlimited).
 
 - 2026-12-23: Switched posting to Buffer (free: 10 scheduled per channel at a time, no monthly cap). Remaining posts live in buffer_queue.json; a daily scheduled task refills Buffer from it. Metricool now only for analytics.
+
+- 2026-12-23 (daily report, last 14 days). INSTAGRAM ANALYTICS STILL FROZEN (4th day), TIKTOK HAS SYNCED: TikTok now has stats through the Dec 21 10 AM post (the last one that published), but Instagram reels still stop at Dec 19 6 PM CT with identical numbers, so the freeze is Instagram-specific (likely the Metricool Instagram connection needs reconnecting), not the posting limit. No stats yet for IG "Dimitri's Top 5" (Dec 20), "Types of Bedwars players" (Dec 20), "Worst ways to lose" (Dec 21). Nothing has published since Dec 21 10 AM (Metricool cap); Buffer takes over from today, and the 21 Metricool posts still PENDING Dec 24-26 will fail on the cap.
+  Followers: TikTok (TKEV07) 3 on Dec 22 (2 on Dec 18, +1). Instagram last known 151 on Dec 19, no newer value.
+  Instagram top 3 (as of Dec 19; views / reach / interactions / shares / skip): Speed Builder 1,418 / 1,248 / 16 / 3 / 49.2%; "What is a sword for" 1,279 / 1,107 / 143 / 18 / 34.3%; "Wya blue?" 1,219 / 1,024 / 20 / 5 / 34.5%.
+  Instagram bottom 3: Bounty wind charge 17 / 6 / 1 / 0 / 81.8%; Brendan 1v2 76 / 134 / 3 / 2 / 60.0%; Top 5 Dynamite ranking 145 / 116 / 0 / 0 / 42.2%.
+  TikTok top 3 (views / likes / comments / shares, length): Little Dynamite 205 / 6 / 0 / 0 (25 s); untitled 202 / 4 / 0 / 0 (39 s); Dimitri's Top 5 ranking 149 / 3 / 0 / 0 (60 s). Next: Brendan 1v2 148 / 3 / 0 / 2 (24 s).
+  TikTok bottom 3: "Why do you need a sword" 29 / 2 / 0 / 0 (72 s); Blender Glittey Play 97 / 3 / 0 / 0 (32 s); Valpipe void chase 102 / 1 / 0 / 0 (25 s). Newly measured Dec 20-21: "Types of Bedwars players" 122 / 2 (64 s), "4 dynamite, green team wiped" 116 / 0, "Waited on the bridge" 105 / 1, "Sword fight wouldn't end" 105 / 0, "6 dynamite, Jack avenged" 104 / 1.
+  60-second rankings on TikTok: Dimitri's Top 5 149, Types of players 122, Top 5 Dynamite 108 = avg 126 vs ~107 for the 6 short clips posted Dec 19-21. Small lift, best when built around one person. Full-watch rate and avg watch time are still empty, so Creator Rewards watch time is still unproven.
+  Trial reels: none published (8 TRIAL_REEL items still Metricool drafts; account not eligible). No winner to share.
+  Lessons: (1) on TikTok the 60 s person-led ranking is the best new format since Dec 17 (149 vs ~107 floor); make the next ranking about one player (Brendan's or Nick's Top 5); (2) dynamite clips are saturated on both apps: 5 dynamite TikToks Dec 18-21 all landed 104-116 with 0-1 likes, matching the Instagram median of ~180; (3) the 3 best TikToks are still the Dec 17 uploads, so the account is stuck on a ~100-view floor: getting posts out again (Buffer) matters more than the edit right now; (4) a frozen IG with a syncing TikTok means checking the Metricool Instagram connection, not waiting.
