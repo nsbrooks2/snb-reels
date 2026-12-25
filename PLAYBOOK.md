@@ -13,7 +13,7 @@ Team (gamer tags ONLY in anything public): Biden46Fan / Koufos41fan, Swootey, Gl
 - Trend check before posting (Nick, Dec 20): ~40 min before each 10:00 / 14:00 / 18:00 slot, a scheduled task updates the hook, up to 2 hashtags and the TikTok title when a current trend (last 7 days) truly fits the clip. No forced trends; the video, cover and time stay the same.
 - TikTok has no trial reels: never post near-duplicates there. TikTok Creator Rewards needs videos of 60+ seconds.
 
-## What is working (as of 2026-12-19 night)
+## What is working (as of 2026-12-24 night)
 Instagram reels, ranked by views:
 1. Speed Builder: 1,416 views, 49% skip rate (best format: real-time skill + "no speed-up")
 2. "What is a sword for" (Nick's own edit): 1,277 views, 143 interactions, 18 shares, 17.8 s avg watch (best engagement)
@@ -21,6 +21,7 @@ Instagram reels, ranked by views:
 4. "Silence" Shut Up edit: 729 views, 31% skip
 5. Ninja bed (Dimitri digs through wool): 655 views, 38% skip, 7 shares (best narrated clip; sneaky bed breaks work)
 Meme-sound / punchline openers have the lowest skip rates (Milwaukee 34%, Silence 31%, sword 34%, Wya blue 34%).
+New since Dec 20 (IG sync resumed Dec 24): "Worst ways to lose" list reel 608 views / 44.9% skip / 9.5 s watch and "Bruce had one plan" 609 / 40.1% (best since Dec 18); "2v1 and they weren't worthy" 26 shares + 29 interactions on 273 views (most shares of any reel); Minecart drive-by climbed to 436 with 9 shares; Brendan diamond 1v1 554.
 Most narrated story / team-wipe reels: 150-400 views with 45-74% skip. Skip rate is still the main problem.
 TikTok (as of Dec 23): Little Dynamite 205, untitled 202, Dimitri's Top 5 ranking 149 (best since Dec 17), Brendan 1v2 148 (better than its 76 on Instagram), "Why do you need a sword" 29. Everything else sits on a ~100-120 view floor.
 
@@ -118,3 +119,15 @@ TikTok (as of Dec 23): Little Dynamite 205, untitled 202, Dimitri's Top 5 rankin
 - End card poster: /home/claude/assets/poster_tags.jpg (real names covered, gamer tags only). Used by vbuild.py since Dec 24.
 
 - RAW TEST (Dec 24): straight clips, untouched, letterboxed in 1080x1920 (black bars top/bottom), short old-style caption. Wind charge raw posted Dec 24 3:31 PM; Epic Victory raw + Blue bed raw at queue front. Compare vs edited versions of the same clips (Swootey Yeeted, Glittey Air Strike, 3 Beds 1 Biden46Fan).
+
+- 2026-12-24 (daily report, last 14 days). INSTAGRAM ANALYTICS SYNCED AGAIN (36 reels, newest today 10:31 AM CT). TIKTOK STILL HAS NOTHING AFTER DEC 21 10 AM: no Buffer TikTok post shows in Metricool yet, so either Buffer's TikTok posts are not going out or Metricool's TikTok sync lags; check Buffer's TikTok channel.
+  Followers: Instagram 152 on Dec 23 (151 on Dec 19, 150 on Dec 17: +2 in a week). TikTok (TKEV07) 3 on Dec 22, no newer value.
+  Instagram top 3 (views / reach / interactions / shares / skip / avg watch): Speed Builder 1,421 / 1,252 / 14 / 3 / 49.4% / 7.7 s; "What is a sword for" 1,286 / 1,111 / 141 / 18 / 34.2% / 17.8 s; "Wya blue?" 1,223 / 1,024 / 19 / 6 / 34.6% / 10.4 s.
+  Best new reels (Dec 20-24): "Bruce had one plan" 609 / 424 / 7 / 1 / 40.1% / 8.6 s (Dec 23 ~7 PM CT); "Worst ways to lose" 608 / 512 / 5 / 1 / 44.9% / 9.5 s (Dec 21 10 AM); Brendan diamond 1v1 554 / 484 / 6 / 4 / 55.0%; "2v1 and they weren't worthy" 273 / 205 / 29 / 26 / 46.7% (Dec 23 ~9 PM CT, record shares).
+  Instagram bottom 3: Bounty wind charge 24 / 9 / 1 / 0 / 85.7%; Brendan 1v2 (Dec 17 repost) 82 / 136 / 2 / 2 / 61.2%; "Bear showed up" 122 / 99 / 2 / 0 / 48.1% (today 10:31 AM, only ~10 h old). Also weak: "Swootey deleted a man with his eyes" 160 / 125 / 0 / 0 / 52.4% (posted 11:39 PM CT, off-slot), Dimitri's Top 5 ranking 197 / 176 / 43.3% but 15.2 s avg watch (best watch of any ranking).
+  TikTok top 3 (views / likes / comments / shares, length): Little Dynamite 205 / 6 / 0 / 0 (25 s); untitled 202 / 4 / 0 / 0 (39 s); Dimitri's Top 5 149 / 3 / 0 / 0 (60 s).
+  TikTok bottom 3: "Why do you need a sword" 29 / 2 / 0 / 0 (72 s); Blender Glittey Play 97 / 3 / 0 / 0 (32 s); Valpipe void chase 102 / 1 / 0 / 0 (25 s). Numbers unchanged since Dec 23; full-watch rate and avg watch time still empty.
+  60-second rankings: TikTok avg 126 vs ~107 floor (unchanged). On Instagram the list format has now caught up: "Worst ways to lose" 608 and Dimitri's Top 5 holds 15.2 s, vs 7.4 s for Top 5 Dynamite.
+  Trial reels: none published (account not eligible), no winner to share.
+  Scheduled Dec 25-27: 15 posts still PENDING in Metricool (6 IG, 9 TikTok). They will fail on the Metricool monthly cap (resets Jan 1), may duplicate the Buffer queue, and their captions still use real names (breaks the Dec 24 names rule). Nick should delete or draft them by hand; this agent does not touch posts.
+  Lessons: (1) list/ranking reels now work on Instagram when the opener is a joke list ("worst ways to lose") or one person (Dimitri's Top 5, 15 s watch), not a dynamite list; (2) short trash-talk captions with an emoji punchline ("2v1 and they weren't worthy 😴", "Bruce had one plan 🕳️") beat descriptive ones: 26 shares and 609 views; (3) the 9 PM CT rule is softer than thought: the 9 PM "2v1" got record shares and the 7 PM Bruce reel 609 views, but the 11:39 PM laser-eyes reel stalled at 160, so keep 10:00/18:00 and never post after ~9 PM; (4) TikTok has had zero measured posts for 3 days, so the TikTok floor problem cannot be worked on until Buffer's TikTok output is confirmed.
