@@ -13,7 +13,7 @@ Team (gamer tags ONLY in anything public): Biden46Fan / Koufos41fan, Swootey, Gl
 - Trend check before posting (Nick, Dec 20): ~40 min before each 10:00 / 14:00 / 18:00 slot, a scheduled task updates the hook, up to 2 hashtags and the TikTok title when a current trend (last 7 days) truly fits the clip. No forced trends; the video, cover and time stay the same.
 - TikTok has no trial reels: never post near-duplicates there. TikTok Creator Rewards needs videos of 60+ seconds.
 
-## What is working (as of 2026-12-24 night)
+## What is working (as of 2026-12-26 night)
 Instagram reels, ranked by views:
 1. Speed Builder: 1,416 views, 49% skip rate (best format: real-time skill + "no speed-up")
 2. "What is a sword for" (Nick's own edit): 1,277 views, 143 interactions, 18 shares, 17.8 s avg watch (best engagement)
@@ -21,6 +21,7 @@ Instagram reels, ranked by views:
 4. "Silence" Shut Up edit: 729 views, 31% skip
 5. Ninja bed (Dimitri digs through wool): 655 views, 38% skip, 7 shares (best narrated clip; sneaky bed breaks work)
 Meme-sound / punchline openers have the lowest skip rates (Milwaukee 34%, Silence 31%, sword 34%, Wya blue 34%).
+Newest winners (Dec 26): "Things that should be illegal in Bedwars" joke list 1,176 views / 43.7% skip / 9.7 s in ~26 h (best new reel since Dec 17); raw untouched "Wind charge" 769 / 44.0% (457 a day earlier).
 New since Dec 20: "Bruce had one plan" 912 views / 38.8% skip (Dec 25; best reel since Dec 18, still climbing); "Worst ways to lose" list reel 609 / 44.8% skip / 9.5 s watch; raw untouched "Wind charge" 457 / 45.7% in its first day (best of the Dec 24 batch); "2v1 and they weren't worthy" 26 shares + 29 interactions on 273 views (most shares of any reel); Minecart drive-by climbed to 436 with 9 shares; Brendan diamond 1v1 554.
 Most narrated story / team-wipe reels: 150-400 views with 45-74% skip. Skip rate is still the main problem.
 TikTok (as of Dec 23): Little Dynamite 205, untitled 202, Dimitri's Top 5 ranking 149 (best since Dec 17), Brendan 1v2 148 (better than its 76 on Instagram), "Why do you need a sword" 29. Everything else sits on a ~100-120 view floor.
@@ -31,6 +32,8 @@ TikTok (as of Dec 23): Little Dynamite 205, untitled 202, Dimitri's Top 5 rankin
 - Trial reels: one winner, many hooks; at most ~3 a day; share the winners to the main feed by hand.
 - Start on a meme sound or a spoken punchline/question, not a narrated setup: those reels skip at 27-34% vs 45-74% for narrated recaps.
 - TikTok blocks Buffer uploads it sees as spam (Dec 24-25: 10 of 13 TikTok posts blocked, mostly clips already posted on TikTok/Instagram). Do not re-upload clips already on the TikTok account; check Buffer errors daily.
+- Joke-list reels are the most reliable Instagram format now: "Things that should be illegal" 1,176 and "Worst ways to lose" 612, vs 150-300 for most clips. Tease one item in the caption ("#3 is just unfair").
+- Holiday/Santa themes did not travel: Santa reels 226-312 views, Santa v2 65.8% skip, Merry Christmas list 186.
 - Stay in the posting slots: both ~9 PM CT reels flopped (bounty wind charge 17 views, bounty bunker 169). Note: Metricool post times are UTC (CT = UTC-6).
 
 ## Tests running
@@ -143,3 +146,14 @@ TikTok (as of Dec 23): Little Dynamite 205, untitled 202, Dimitri's Top 5 rankin
   Trial reels: none (account not eligible), no winner to share.
   Scheduled Dec 25-28 in Metricool: 5 ERROR today (cap) and 13 PENDING Dec 26-28 (4 IG, 9 TikTok) that will fail on the monthly cap; captions still use real names. Nick should draft/delete them by hand.
   Lessons: (1) the raw, untouched Wind charge clip (457) beat every edited reel posted the same day (Bear 163, Cocoa Puffs 162, laser eyes 183): one data point, but the RAW test is leaning raw; post the other two raw clips before judging; (2) Bruce at 912 confirms short trash-talk captions with one emoji punchline keep growing for days; (3) the Cocoa Puffs joke caption (73.7% skip, 4.4 s) shows a meme caption without a punchline play in the first second does not work; (4) TikTok growth is blocked by spam flags, not by the edits: stop re-uploading clips already on TikTok and send only new clips there.
+
+- 2026-12-26 (daily report, last 14 days). TIKTOK STILL HAS NO MEASURED POST AFTER DEC 21 10 AM (5th day); Instagram synced through today 10:07 AM CT. The 3D "Nobody breaks beds" reel (Dec 24) does not appear in Metricool's Instagram reels at all.
+  Followers: Instagram 151 on Dec 25 (150 Dec 24, 152 Dec 23, 150 Dec 17: flat for 9 days). TikTok (TKEV07) 3 on Dec 22, no newer value.
+  Instagram top 3 (views / reach / interactions / shares / skip / avg watch): Speed Builder 1,424 / 1,254 / 14 / 3 / 49.5% / 7.7 s; "What is a sword for" 1,290 / 1,113 / 141 / 18 / 34.3% / 17.9 s; "Wya blue?" 1,225 / 1,024 / 19 / 6 / 34.6% / 10.4 s. Right behind: "Things that should be illegal in Bedwars" 1,176 / 1,075 / 6 / 4 / 43.7% / 9.7 s (posted Dec 25 6:06 PM CT, ~26 h old, will pass them).
+  Movers: raw "Wind charge" 769 / 599 / 8 / 1 / 44.0% / 7.4 s (457 yesterday, +68%); "Bruce had one plan" 913 (flat now); "We killed Santa" 312 / 7 shares; "2v1 and they weren't worthy" 306 / 26 shares.
+  Instagram bottom 3: Bounty wind charge 24 / 9 / 1 / 0 / 85.7%; Brendan 1v2 repost 83 / 136 / 2 / 2 / 61.8%; "Waited on the bridge" 161 / 130 / 0 / 0 / 71.9% / 4.2 s. Early and weak: "Rating our own plays 1-10" 129 / 113 / 0 / 0 / 56.4% (today 10:07 AM, ~10 h); Santa v2 226 / 65.8% skip / 4.0 s; Merry Christmas list 186 / 54.8%; Cocoa Puffs 168 / 73.0%.
+  TikTok top 3 (views / likes / comments / shares, length; unchanged since Dec 23): Little Dynamite 205 / 6 / 0 / 0 (25 s); untitled 202 / 4 / 0 / 0 (39 s); Dimitri's Top 5 149 / 3 / 0 / 0 (60 s).
+  TikTok bottom 3: "Why do you need a sword" 29 / 2 / 0 / 0 (72 s); Blender Glittey Play 97 / 3 / 0 / 0 (32 s); Valpipe void chase 102 / 1 / 0 / 0 (25 s). Full-watch rate and avg watch time still empty; 60 s rankings unchanged (avg 126 vs ~107 floor).
+  Trial reels: none (account not eligible), no winner to share.
+  Scheduled Dec 27-29 in Metricool: 8 PENDING (IG: 14 dynamite 10 AM and "who's the bum" 6 PM Dec 27; TikTok: Things illegal, Every kill a different sound, Rating 1-10 on Dec 27, Best plays, 14 dynamite, Who's the bum on Dec 28). They will fail on the Metricool monthly cap (resets Jan 1), may duplicate Buffer, and captions still use real names. Nick should draft/delete them by hand.
+  Lessons: (1) joke lists are now the best Instagram format: "Things that should be illegal" did 1,176 in a day, the fastest start since Dec 17, joining "Worst ways to lose" (612); make a part 2 of each; (2) the RAW test now clearly leans raw: untouched Wind charge 769 beats every edited reel from Dec 24-25 (Bear 167, Cocoa Puffs 168, Santa v2 226), so post the two remaining raw clips next; (3) Christmas/Santa reels underperformed (186-312, up to 65.8% skip): seasonal topics did not beat the normal clips; (4) "Rating our plays 1-10" opened slow (56.4% skip at 10 h); judge tomorrow before making more ratings.
