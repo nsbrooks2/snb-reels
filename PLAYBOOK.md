@@ -13,7 +13,8 @@ Team (gamer tags ONLY in anything public): Biden46Fan / Koufos41fan, Swootey, Gl
 - Trend check before posting (Nick, Dec 20): ~40 min before each 10:00 / 14:00 / 18:00 slot, a scheduled task updates the hook, up to 2 hashtags and the TikTok title when a current trend (last 7 days) truly fits the clip. No forced trends; the video, cover and time stay the same.
 - TikTok has no trial reels: never post near-duplicates there. TikTok Creator Rewards needs videos of 60+ seconds.
 
-## What is working (as of 2026-12-26 night)
+## What is working (as of 2026-12-27 night)
+NEW #1 (Dec 27): Speed Builder repost with a challenge hook "Can you do this? Walls in 3, bridge in 4" 1,467 views / 43.6% skip / 25 interactions / 8 shares in ~26 h, beating the original's 11-day total with a 6-point lower skip. Reposting a proven clip with a new question/challenge hook works (our stand-in for trial reels).
 Instagram reels, ranked by views:
 1. Speed Builder: 1,416 views, 49% skip rate (best format: real-time skill + "no speed-up")
 2. "What is a sword for" (Nick's own edit): 1,277 views, 143 interactions, 18 shares, 17.8 s avg watch (best engagement)
@@ -34,6 +35,7 @@ TikTok (as of Dec 23): Little Dynamite 205, untitled 202, Dimitri's Top 5 rankin
 - TikTok blocks Buffer uploads it sees as spam (Dec 24-25: 10 of 13 TikTok posts blocked, mostly clips already posted on TikTok/Instagram). Do not re-upload clips already on the TikTok account; check Buffer errors daily.
 - Joke-list reels are the most reliable Instagram format now: "Things that should be illegal" 1,176 and "Worst ways to lose" 612, vs 150-300 for most clips. Tease one item in the caption ("#3 is just unfair").
 - Holiday/Santa themes did not travel: Santa reels 226-312 views, Santa v2 65.8% skip, Merry Christmas list 186.
+- Repost proven winners with a new hook on Instagram (not TikTok): the "Can you do this?" Speed Builder repost did 1,467 in a day vs 1,424 for the original over 11 days. A direct challenge to the viewer beats a description.
 - Stay in the posting slots: both ~9 PM CT reels flopped (bounty wind charge 17 views, bounty bunker 169). Note: Metricool post times are UTC (CT = UTC-6).
 
 ## Tests running
@@ -159,3 +161,14 @@ TikTok (as of Dec 23): Little Dynamite 205, untitled 202, Dimitri's Top 5 rankin
   Lessons: (1) joke lists are now the best Instagram format: "Things that should be illegal" did 1,176 in a day, the fastest start since Dec 17, joining "Worst ways to lose" (612); make a part 2 of each; (2) the RAW test now clearly leans raw: untouched Wind charge 769 beats every edited reel from Dec 24-25 (Bear 167, Cocoa Puffs 168, Santa v2 226), so post the two remaining raw clips next; (3) Christmas/Santa reels underperformed (186-312, up to 65.8% skip): seasonal topics did not beat the normal clips; (4) "Rating our plays 1-10" opened slow (56.4% skip at 10 h); judge tomorrow before making more ratings.
 
 - BAIT FORMAT (Dec 27, works per user): subpar/ordinary raw plays, letterboxed, top-bar hook that oversells it ("Fastest bow kill on The Hive" on a 28s bow kill). Nerds comment "trash" = engagement. Short caption + "Rate it 1-10". Make more of these.
+
+- 2026-12-27 (daily report, last 14 days). TIKTOK STILL HAS NO MEASURED POST AFTER DEC 21 10 AM (6th day); Instagram synced through today 10:09 AM CT.
+  Followers: Instagram 151 on Dec 26 (151 Dec 25, 150 Dec 24, 152 Dec 23: flat for 10 days). TikTok (TKEV07) 3 on Dec 22, no newer value.
+  Instagram top 3 (views / reach / interactions / shares / skip): "Can you do this? Walls in 3, bridge in 4" (Speed Builder repost, Dec 26 6:05 PM CT) 1,467 / 1,242 / 25 / 8 / 43.6% (~26 h old, new #1); original Speed Builder 1,424 / 1,254 / 14 / 3 / 49.5%; "What is a sword for" 1,290 / 1,113 / 141 / 18 / 34.3%. Right behind: "Things that should be illegal" 1,195 / 1,090 / 6 / 4 / 43.8% (+19 today, has plateaued); "Wya blue?" 1,225.
+  Movers: raw "Wind charge" 770 (flat, 769 yesterday); Bruce 913 (flat).
+  Instagram bottom 3: Bounty wind charge 24 / 9 / 1 / 0 / 85.7%; Brendan 1v2 repost 83 / 136 / 2 / 2 / 61.8%; "Rating our own plays 1-10" 141 / 123 / 0 / 0 / 59.5% (~34 h, confirmed weak). Also weak: raw "Epic Victory" 146 / 120 / 1 / 0 / 73.3% (today 10:09 AM, ~10 h); "Every kill gets a different sound" 150 / 135 / 0 / 0 / 53.6% (Dec 26 2 PM).
+  TikTok top 3 (views / likes / comments / shares, length; unchanged since Dec 23): Little Dynamite 205 / 6 / 0 / 0 (25 s); untitled 202 / 4 / 0 / 0 (39 s); Dimitri's Top 5 149 / 3 / 0 / 0 (60 s).
+  TikTok bottom 3: "Why do you need a sword" 29 / 2 / 0 / 0 (72 s); Blender Glittey Play 97 / 3 / 0 / 0 (32 s); Valpipe void chase 102 / 1 / 0 / 0 (25 s). Full-watch rate and avg watch time still empty; 60 s rankings unchanged (avg 126 vs ~107 floor), so Creator Rewards watch time is still unproven.
+  Trial reels: none (account not eligible), no winner to share.
+  Scheduled Dec 28-30 in Metricool: 3 TikTok PENDING Dec 28 (Best plays 10 AM, 14 dynamite 2 PM, Who's the bum 6 PM). They will fail on the Metricool monthly cap (resets Jan 1) and their captions use real names; the two Dec 27 IG Metricool posts never showed up in analytics.
+  Lessons: (1) a new hook on a proven clip beats new clips: the "Can you do this?" Speed Builder repost (1,467 in a day, 25 interactions, 8 shares) is the fastest start ever; repost "Wya blue?" and "What is a sword for" the same way; (2) the RAW test is now split: raw Wind charge 770 but raw Epic Victory 146 / 73.3% skip, so raw works only when the clip opens on the action (wind charge launch), not on a slow victory screen; (3) rating/sound-gimmick formats are not working: "Rating 1-10" 141 / 59.5% and "Every kill a different sound" 150 / 53.6% vs joke lists at 600-1,200; (4) joke-list reels plateau after ~24 h (Things illegal +19 today), so the list needs a steady supply (part 2s), not waiting.
