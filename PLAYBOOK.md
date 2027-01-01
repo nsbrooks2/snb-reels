@@ -13,7 +13,8 @@ Team (gamer tags ONLY in anything public): Biden46Fan / Koufos41fan, Swootey, Gl
 - Trend check before posting (Nick, Dec 20): ~40 min before each 10:00 / 14:00 / 18:00 slot, a scheduled task updates the hook, up to 2 hashtags and the TikTok title when a current trend (last 7 days) truly fits the clip. No forced trends; the video, cover and time stay the same.
 - TikTok has no trial reels: never post near-duplicates there. TikTok Creator Rewards needs videos of 60+ seconds.
 
-## What is working (as of 2026-12-27 night)
+## What is working (as of 2026-12-31 night)
+NEW (Dec 31): "So close 😭" near-miss/fail with a twist: 987 views / 51 interactions / 41 shares / 40.8% skip in ~34 h = most shared reel ever. Raw "Blue bed" 926 / 46.3% (raw clips that open on the action keep beating edited ones). "Wya blue? …found them" repost 617 / 40.4% (new-hook reposts work again, weaker than Speed Builder's).
 NEW #1 (Dec 27): Speed Builder repost with a challenge hook "Can you do this? Walls in 3, bridge in 4" 1,467 views / 43.6% skip / 25 interactions / 8 shares in ~26 h, beating the original's 11-day total with a 6-point lower skip. Reposting a proven clip with a new question/challenge hook works (our stand-in for trial reels).
 Instagram reels, ranked by views:
 1. Speed Builder: 1,416 views, 49% skip rate (best format: real-time skill + "no speed-up")
@@ -36,6 +37,8 @@ TikTok (as of Dec 23): Little Dynamite 205, untitled 202, Dimitri's Top 5 rankin
 - Joke-list reels are the most reliable Instagram format now: "Things that should be illegal" 1,176 and "Worst ways to lose" 612, vs 150-300 for most clips. Tease one item in the caption ("#3 is just unfair").
 - Holiday/Santa themes did not travel: Santa reels 226-312 views, Santa v2 65.8% skip, Merry Christmas list 186.
 - Repost proven winners with a new hook on Instagram (not TikTok): the "Can you do this?" Speed Builder repost did 1,467 in a day vs 1,424 for the original over 11 days. A direct challenge to the viewer beats a description.
+- Fails and near-misses get shared, flexes don't: "So close 😭" 41 shares vs 0 for the overclaim bait hooks ("fastest bow kill", "quickest final kill", "insane game sense": 131-162 views, 54-63% skip, 0 interactions, Dec 30-31).
+- Raw beats edited when the clip opens on the action: raw Blue bed 926 and Wind charge 783 vs edited Air Strike 155 / Fireballs 161; raw Epic Victory (slow victory screen) 180.
 - Stay in the posting slots: both ~9 PM CT reels flopped (bounty wind charge 17 views, bounty bunker 169). Note: Metricool post times are UTC (CT = UTC-6).
 
 ## Tests running
@@ -206,3 +209,13 @@ TikTok (as of Dec 23): Little Dynamite 205, untitled 202, Dimitri's Top 5 rankin
   TikTok bottom 3: "Why do you need a sword" 29 / 2 / 0 / 0 (72 s); Blender Glittey Play 97 / 3 / 0 / 0 (32 s); Valpipe void chase 102 / 1 / 0 / 0 (25 s). Full-watch rate and avg watch time still empty, so the 60 s rankings (avg 124 vs ~112) are still a small views edge with unproven watch time.
   Trial reels: none (account not eligible), no winner to share. Metricool has no scheduled posts Dec 30-Jan 2 (Buffer holds 4 IG + 2 TikTok for Dec 31-Jan 1).
   Lessons: (1) no new data, so "What is working" stays as is; (2) the IG freeze is now longer than the Dec 20-23 one, and 11 unmeasured reels hold the two open tests (the "Wya blue?" new-hook repost and the bait "fastest/quickest" hooks), so reconnecting Metricool's Instagram is the most valuable 2-minute fix; (3) the TikTok route via Buffer is dead (21/21): stop queuing TikTok in Buffer and post one video straight from the TikTok app to check the account.
+
+- 2026-12-31 (daily report, last 14 days = Dec 17-31). INSTAGRAM ANALYTICS SYNCED AGAIN (48 reels, newest today 10:10 AM CT): the Dec 27-31 reels finally have numbers. TIKTOK STILL HAS NOTHING AFTER DEC 24 3:31 PM CT (7th day; all 18 TikToks unchanged). Metricool has no scheduled posts Dec 31-Jan 3.
+  Followers: Instagram 150 on Dec 30 (151 Dec 26, 150 Dec 17: flat for two weeks). TikTok (TKEV07) 3 on Dec 27, no newer value.
+  Instagram top 3 (views / reach / interactions / shares / skip): "Can you do this? Walls in 3, bridge in 4" 1,518 / 1,251 / 27 / 8 / 43.7%; "Wya blue?" (original) 1,227 / 1,024 / 19 / 6 / 34.7%; "Things that should be illegal" 1,201 / 1,096 / 6 / 4 / 43.9%.
+  Best new reels (Dec 27-31): "So close 😭 Killed Swety, bridged to his bed… and Swety had other plans" (Dec 30 10 AM) 987 / 819 / 51 / 41 / 40.8% = RECORD shares and interactions, ~34 h old; raw "Blue bed" (Dec 27 2 PM) 926 / 638 / 16 / 6 / 46.3%; "Wya blue? …found them" repost (Dec 28 6 PM) 617 / 473 / 12 / 9 / 40.4%; Chicken 363 / 12 / 5.
+  Instagram bottom 3: Brendan 1v2 repost (Dec 17) 83 / 136 / 2 / 2 / 61.8%; "Insane game sense 🧠" 131 / 107 / 0 / 0 / 62.7% (today 10 AM, ~10 h); "4 dynamite. One click. Game over" 145 / 122 / 0 / 0 / 68.5%. Also weak: "The fastest bow kill on The Hive" 151 / 0 / 55.0%; Air Strike 155 / 61.7%; Rating 1-10 150 / 59.4%; Fireballs 161 / 60.7%; "The quickest final kill you'll ever see" 162 / 0 / 54.0%.
+  TikTok top 3 (views / likes / comments / shares, length; unchanged): Little Dynamite 205 / 6 / 0 / 0 (25 s); untitled 203 / 4 / 0 / 0 (39 s); Dimitri's Top 5 150 / 3 / 0 / 0 (60 s).
+  TikTok bottom 3 (unchanged): "Why do you need a sword" 29 / 2 / 0 / 0 (72 s); Blender Glittey Play 97 / 3 / 0 / 0 (32 s); Valpipe void chase 102 / 1 / 0 / 0 (25 s). Full-watch rate and avg watch time still empty, so the 60 s rankings (avg 124 vs ~112) stay a small views edge with unproven watch time.
+  Trial reels: none (account not eligible), no winner to share.
+  Lessons: (1) a relatable near-miss/fail with a twist ("So close 😭") is the most shared reel ever (41 shares, 51 interactions, 40.8% skip): viewers share fails, not flexes; make more "almost" clips; (2) the bait "fastest/quickest/insane" hooks flopped on Instagram: 131-162 views, 54-63% skip and 0 interactions across all three, so the overclaim hook is not pulling the "trash" comments it was meant to; pause it until Nick decides; (3) the RAW test now leans raw 2 of 3: Blue bed 926 and Wind charge 783 vs Epic Victory 180, and raw beats the edited Glittey clips from the same days (Air Strike 155, Fireballs 161); raw works when the clip opens on the action; (4) the new-hook repost works again but weaker: "Wya blue?" repost 617 / 40.4% in ~2 days (Speed Builder repost 1,518), still 3-4x the new edited clips.
